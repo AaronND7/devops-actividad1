@@ -94,8 +94,16 @@
         </div>
 
         <div class="version">
-            <p>🌟 Versión inicial - Commit inicial</p>
+            <p>🌟 Versión actualizada - Con nueva sección de contacto</p>
             <p>Fecha: <span id="fecha"></span></p>
+            <p>Última actualización: <span id="actualizacion"></span></p>
+        </div>
+
+        <div class="info-card">
+            <h2>📧 Contacto</h2>
+            <p><strong>Email:</strong> al02937849@tecmilenio.mx</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/AaronND7" style="color: #4CAF50;">@AaronND7</a></p>
+            <p><strong>Proyecto:</strong> <a href="https://github.com/AaronND7/devops-actividad1" style="color: #4CAF50;">devops-actividad1</a></p>
         </div>
     </div>
 
@@ -105,6 +113,7 @@
             month: 'long',
             day: 'numeric'
         });
+        document.getElementById('actualizacion').textContent = new Date().toLocaleString('es-MX');
     </script>
 </body>
 </html>
