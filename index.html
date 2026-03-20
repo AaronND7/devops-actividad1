@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Actividad 1 - Aaron Navarro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        .info-card {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 4px solid #4CAF50;
+        }
+        .version {
+            text-align: center;
+            font-size: 1.2em;
+            margin-top: 30px;
+            padding: 15px;
+            background: rgba(76, 175, 80, 0.3);
+            border-radius: 5px;
+        }
+        .tech-stack {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        .tech-item {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 DevOps Actividad 1</h1>
+        
+        <div class="info-card">
+            <h2>📋 Información del Proyecto</h2>
+            <p><strong>Estudiante:</strong> Aaron Navarro</p>
+            <p><strong>Matrícula:</strong> al02937849</p>
+            <p><strong>Actividad:</strong> Despliegue de sitio estático en AWS S3</p>
+        </div>
+
+        <div class="info-card">
+            <h2>🛠️ Stack Tecnológico</h2>
+            <div class="tech-stack">
+                <span class="tech-item">Git</span>
+                <span class="tech-item">GitHub</span>
+                <span class="tech-item">AWS S3</span>
+                <span class="tech-item">AWS CLI</span>
+                <span class="tech-item">HTML5</span>
+                <span class="tech-item">CSS3</span>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <h2>📝 Descripción</h2>
+            <p>Este sitio web es parte de la actividad 1 de DevOps, donde implementamos un flujo de trabajo completo desde el control de versiones con Git hasta el despliegue en la nube utilizando AWS S3.</p>
+            <p>El proyecto demuestra:</p>
+            <ul>
+                <li>Gestión de código con Git y GitHub</li>
+                <li>Despliegue automatizado con AWS CLI</li>
+                <li>Despliegue manual mediante AWS Console</li>
+                <li>Integración continua y despliegue continuo (CI/CD)</li>
+            </ul>
+        </div>
+
+        <div class="version">
+            <p>🌟 Versión inicial - Commit inicial</p>
+            <p>Fecha: <span id="fecha"></span></p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('fecha').textContent = new Date().toLocaleDateString('es-MX', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+        });
+    </script>
+</body>
+</html>
